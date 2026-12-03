@@ -5029,6 +5029,30 @@
           "h2h_zero_perc": "0.00",
           "composite_score": 0.0,
           "status": ""
+        },
+        {
+          "date": "2026-12-04",
+          "match": "Telstar vs Groningen",
+          "final_odds": "3.61",
+          "original_prediction": "Under2.5 (converted)",
+          "score": "",
+          "team_zero_perc": "0.00",
+          "h2h_under_perc": "100.00",
+          "h2h_zero_perc": "0.00",
+          "composite_score": 0.0,
+          "status": ""
+        },
+        {
+          "date": "2026-12-04",
+          "match": "RFC de Liege vs Lokeren-Temse",
+          "final_odds": "3.95",
+          "original_prediction": "Under2.5 (converted)",
+          "score": "",
+          "team_zero_perc": "0.00",
+          "h2h_under_perc": "75.00",
+          "h2h_zero_perc": "0.00",
+          "composite_score": 0.0,
+          "status": ""
         }
       ],
       "single_stats": {
@@ -5038,8 +5062,8 @@
         "message": "No valid 2-match combos in 2026-12."
       },
       "filtered_stats": {
-        "total_under_matches_in_month": 30,
-        "top2_selected": 6
+        "total_under_matches_in_month": 40,
+        "top2_selected": 8
       }
     }
   ],
@@ -5059,7 +5083,7 @@
     "Single Match EV: 0.2930 (💰 POSITIVE (potentially profitable))",
     "Daily Combo EV: 0.6992 (💰 POSITIVE (potentially profitable))",
     "Strategy: Select top 2 Under2.5 matches per day by ranking score (Team Zero% + H2H Zero%)",
-    "Total Under2.5 matches analyzed: 2080",
+    "Total Under2.5 matches analyzed: 2090",
     "Adaptive fallback days used (strict<2.0): 4"
   ],
   "selection_criteria": "Top 2 per day by H2H Under % with odds >= 2.0; fallback fills nearest below-threshold odds when fewer than 2; hard floor >= 1.85"
