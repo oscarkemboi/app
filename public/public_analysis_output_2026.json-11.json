@@ -238,16 +238,16 @@
   ],
   "yearly_stats": {
     "single_stats": {
-      "under_2.5_percentage": "37.62%",
-      "under_2.5_count": "38/101",
+      "under_2.5_percentage": "37.25%",
+      "under_2.5_count": "38/102",
       "average_odds": "2.69"
     }
   },
   "notable_analysis": [
-    "Single Match EV: 0.0110 (💰 POSITIVE (potentially profitable))",
+    "Single Match EV: 0.0035 (💰 POSITIVE (potentially profitable))",
     "Strategy: Select top 2 matches per day with highest H2H Under % and odds >= 2.0",
     "Note: * indicates Over2.5 predictions converted to Under2.5 odds",
-    "Total matches analyzed: 255",
+    "Total matches analyzed: 257",
     "Matches converted from Over2.5: 0"
   ],
   "conversion_info": {
