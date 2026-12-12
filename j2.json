@@ -2863,6 +2863,70 @@
       "Year": "2026",
       "Win": null,
       "Profit": 0
+    },
+    {
+      "Date": "2026-12-12",
+      "Team A": "Kilmarnock",
+      "Team B": "Dundee",
+      "League": "N/A",
+      "Prediction": "Under2.5",
+      "Original Pred_": "Under2.5",
+      "Confidence": 0.920053929807844,
+      "Possible Score": "1-0 / 0-0",
+      "Odds": 2.21,
+      "Actual Score": "0-1",
+      "League Rank": 1132,
+      "Year": "2026",
+      "Win": true,
+      "Profit": 121.0
+    },
+    {
+      "Date": "2026-12-12",
+      "Team A": "Iraklis",
+      "Team B": "Aris Thessalonik",
+      "League": "N/A",
+      "Prediction": "Under2.5",
+      "Original Pred_": "Over2.5",
+      "Confidence": 0.9016160371584261,
+      "Possible Score": "1-0 / 0-0",
+      "Odds": 2.31,
+      "Actual Score": "1-0",
+      "League Rank": 1132,
+      "Year": "2026",
+      "Win": true,
+      "Profit": 131.0
+    },
+    {
+      "Date": "2026-12-13",
+      "Team A": "CD Alcoyano",
+      "Team B": "Yeclano",
+      "League": "N/A",
+      "Prediction": "Under2.5",
+      "Original Pred_": "Over2.5",
+      "Confidence": 0.9686116034875811,
+      "Possible Score": "1-0 / 0-0",
+      "Odds": 2.49,
+      "Actual Score": "",
+      "League Rank": 1132,
+      "Year": "2026",
+      "Win": null,
+      "Profit": 0
+    },
+    {
+      "Date": "2026-12-13",
+      "Team A": "Modena",
+      "Team B": "Catanzaro",
+      "League": "N/A",
+      "Prediction": "Under2.5",
+      "Original Pred_": "Under2.5",
+      "Confidence": 0.9257284453886993,
+      "Possible Score": "1-0 / 0-0",
+      "Odds": 2.15,
+      "Actual Score": "",
+      "League Rank": 1132,
+      "Year": "2026",
+      "Win": null,
+      "Profit": 0
     }
   ],
   "monthly_stats": {
@@ -2886,14 +2950,21 @@
       "total": 1,
       "profit": 100.0,
       "win_rate": 100.0
+    },
+    "2026-12": {
+      "wins": 2,
+      "losses": 0,
+      "total": 2,
+      "profit": 252.0,
+      "win_rate": 100.0
     }
   },
   "yearly_stats": {
     "2026": {
-      "wins": 8,
+      "wins": 10,
       "losses": 0,
-      "total": 8,
-      "profit": 911.0,
+      "total": 10,
+      "profit": 1163.0,
       "win_rate": 100.0
     }
   }
