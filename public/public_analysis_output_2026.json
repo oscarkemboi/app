@@ -1666,8 +1666,7 @@
           "score": "4-0",
           "h2h_under": "100.00%",
           "status": "🟠",
-          "was_converted": true,
-          "score_source": "bettingclosed"
+          "was_converted": true
         },
         {
           "date": "2026-12-13",
@@ -1676,38 +1675,39 @@
           "original_odds": "2.39",
           "original_prediction": "Under2.5",
           "final_prediction": "Under2.5",
-          "score": "",
+          "score": "0-4",
           "h2h_under": "100.00%",
           "status": "🟠",
-          "was_converted": false
+          "was_converted": false,
+          "score_source": "bettingclosed"
         }
       ],
       "single_stats": {
-        "under_2.5_percentage": "50.00%",
-        "under_2.5_count": "1/2",
-        "average_odds": "2.92"
+        "under_2.5_percentage": "33.33%",
+        "under_2.5_count": "1/3",
+        "average_odds": "2.67"
       },
       "combo_stats": {
         "message": "No valid 2-match combos in 2026-12."
       },
       "filtered_stats": {
-        "total_matches_in_month": 8,
+        "total_matches_in_month": 9,
         "matches_above_threshold": 5
       }
     }
   ],
   "yearly_stats": {
     "single_stats": {
-      "under_2.5_percentage": "37.25%",
-      "under_2.5_count": "38/102",
+      "under_2.5_percentage": "36.89%",
+      "under_2.5_count": "38/103",
       "average_odds": "2.69"
     }
   },
   "notable_analysis": [
-    "Single Match EV: 0.0035 (💰 POSITIVE (potentially profitable))",
+    "Single Match EV: -0.0081 (📉 NEGATIVE)",
     "Strategy: Select top 2 matches per day with highest H2H Under % and odds >= 2.0",
     "Note: * indicates Over2.5 predictions converted to Under2.5 odds",
-    "Total matches analyzed: 258",
+    "Total matches analyzed: 259",
     "Matches converted from Over2.5: 0"
   ],
   "conversion_info": {
