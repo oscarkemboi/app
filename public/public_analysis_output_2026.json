@@ -1678,36 +1678,47 @@
           "score": "0-4",
           "h2h_under": "100.00%",
           "status": "🟠",
-          "was_converted": false,
-          "score_source": "bettingclosed"
+          "was_converted": false
+        },
+        {
+          "date": "2026-12-16",
+          "match": "Persija Jakarta vs Madura United",
+          "final_odds": "3.68",
+          "original_odds": "1.47",
+          "original_prediction": "Over2.5",
+          "final_prediction": "Under2.5 (converted)",
+          "score": "",
+          "h2h_under": "57.14%",
+          "status": "🟠",
+          "was_converted": true
         }
       ],
       "single_stats": {
-        "under_2.5_percentage": "33.33%",
-        "under_2.5_count": "1/3",
-        "average_odds": "2.67"
+        "under_2.5_percentage": "25.00%",
+        "under_2.5_count": "1/4",
+        "average_odds": "2.60"
       },
       "combo_stats": {
         "message": "No valid 2-match combos in 2026-12."
       },
       "filtered_stats": {
-        "total_matches_in_month": 9,
-        "matches_above_threshold": 5
+        "total_matches_in_month": 10,
+        "matches_above_threshold": 6
       }
     }
   ],
   "yearly_stats": {
     "single_stats": {
-      "under_2.5_percentage": "36.89%",
-      "under_2.5_count": "38/103",
+      "under_2.5_percentage": "36.54%",
+      "under_2.5_count": "38/104",
       "average_odds": "2.69"
     }
   },
   "notable_analysis": [
-    "Single Match EV: -0.0081 (📉 NEGATIVE)",
+    "Single Match EV: -0.0187 (📉 NEGATIVE)",
     "Strategy: Select top 2 matches per day with highest H2H Under % and odds >= 2.0",
     "Note: * indicates Over2.5 predictions converted to Under2.5 odds",
-    "Total matches analyzed: 259",
+    "Total matches analyzed: 260",
     "Matches converted from Over2.5: 0"
   ],
   "conversion_info": {
