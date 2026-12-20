@@ -243,41 +243,89 @@
           "h2h_zero_perc": "0.00",
           "composite_score": 0.0,
           "status": ""
+        },
+        {
+          "date": "2026-12-20",
+          "match": "Brighton Hove Al vs Ipswich Town",
+          "final_odds": "3.30",
+          "original_prediction": "Under2.5 (converted)",
+          "score": "4-0",
+          "team_zero_perc": "0.00",
+          "h2h_under_perc": "100.00",
+          "h2h_zero_perc": "0.00",
+          "composite_score": 0.0,
+          "status": "🟠"
+        },
+        {
+          "date": "2026-12-20",
+          "match": "CD Cieza vs Real Murcia B",
+          "final_odds": "2.58",
+          "original_prediction": "Under2.5 (converted)",
+          "score": "0-0",
+          "team_zero_perc": "0.00",
+          "h2h_under_perc": "100.00",
+          "h2h_zero_perc": "0.00",
+          "composite_score": 0.0,
+          "status": "✅"
+        },
+        {
+          "date": "2026-12-21",
+          "match": "Pyrgos 1968 vs Panthrakikos",
+          "final_odds": "2.38",
+          "original_prediction": "Under2.5 (converted)",
+          "score": "",
+          "team_zero_perc": "0.00",
+          "h2h_under_perc": "100.00",
+          "h2h_zero_perc": "0.00",
+          "composite_score": 0.0,
+          "status": ""
+        },
+        {
+          "date": "2026-12-21",
+          "match": "CSD Municipal vs Xelaju MC",
+          "final_odds": "2.05",
+          "original_prediction": "Under2.5",
+          "score": "",
+          "team_zero_perc": "0.00",
+          "h2h_under_perc": "71.43",
+          "h2h_zero_perc": "0.00",
+          "composite_score": 0.0,
+          "status": ""
         }
       ],
       "single_stats": {
-        "under_2.5_percentage": "100.00%",
-        "under_2.5_count": "2/2",
-        "average_odds": "3.16"
+        "under_2.5_percentage": "75.00%",
+        "under_2.5_count": "3/4",
+        "average_odds": "3.05"
       },
       "combo_stats": {
-        "combo_under_2.5_percentage": "100.00%",
-        "combo_under_2.5_count": "1/1",
-        "average_combo_odds": "9.96"
+        "combo_under_2.5_percentage": "50.00%",
+        "combo_under_2.5_count": "1/2",
+        "average_combo_odds": "9.24"
       },
       "filtered_stats": {
-        "total_under_matches_in_month": 100,
-        "top2_selected": 20
+        "total_under_matches_in_month": 120,
+        "top2_selected": 24
       }
     }
   ],
   "yearly_stats": {
     "single_stats": {
       "under_2.5_percentage": "50.57%",
-      "under_2.5_count": "88/174",
-      "average_odds": "2.59"
+      "under_2.5_count": "89/176",
+      "average_odds": "2.60"
     },
     "combo_stats": {
-      "combo_under_2.5_percentage": "26.19%",
-      "combo_under_2.5_count": "22/84",
-      "average_combo_odds": "6.75"
+      "combo_under_2.5_percentage": "25.88%",
+      "combo_under_2.5_count": "22/85",
+      "average_combo_odds": "6.78"
     }
   },
   "notable_analysis": [
-    "Single Match EV: 0.3112 (💰 POSITIVE (potentially profitable))",
-    "Daily Combo EV: 0.7691 (💰 POSITIVE (potentially profitable))",
+    "Single Match EV: 0.3130 (💰 POSITIVE (potentially profitable))",
+    "Daily Combo EV: 0.7536 (💰 POSITIVE (potentially profitable))",
     "Strategy: Select top 2 Under2.5 matches per day by ranking score (Team Zero% + H2H Zero%)",
-    "Total Under2.5 matches analyzed: 2150",
+    "Total Under2.5 matches analyzed: 2170",
     "Adaptive fallback days used (strict<2.0): 4"
   ],
   "selection_criteria": "Top 2 per day by H2H Under % with odds >= 2.0; fallback fills nearest below-threshold odds when fewer than 2; hard floor >= 1.85"
