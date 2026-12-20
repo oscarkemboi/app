@@ -46,20 +46,20 @@
   "yearly_stats": {
     "single_stats": {
       "under_2.5_percentage": "50.57%",
-      "under_2.5_count": "88/174",
-      "average_odds": "2.59"
+      "under_2.5_count": "89/176",
+      "average_odds": "2.60"
     },
     "combo_stats": {
-      "combo_under_2.5_percentage": "26.19%",
-      "combo_under_2.5_count": "22/84",
-      "average_combo_odds": "6.75"
+      "combo_under_2.5_percentage": "25.88%",
+      "combo_under_2.5_count": "22/85",
+      "average_combo_odds": "6.78"
     }
   },
   "notable_analysis": [
-    "Single Match EV: 0.3112 (💰 POSITIVE (potentially profitable))",
-    "Daily Combo EV: 0.7691 (💰 POSITIVE (potentially profitable))",
+    "Single Match EV: 0.3130 (💰 POSITIVE (potentially profitable))",
+    "Daily Combo EV: 0.7536 (💰 POSITIVE (potentially profitable))",
     "Strategy: Select top 2 Under2.5 matches per day by ranking score (Team Zero% + H2H Zero%)",
-    "Total Under2.5 matches analyzed: 2150",
+    "Total Under2.5 matches analyzed: 2170",
     "Adaptive fallback days used (strict<2.0): 4"
   ],
   "selection_criteria": "Top 2 per day by H2H Under % with odds >= 2.0; fallback fills nearest below-threshold odds when fewer than 2; hard floor >= 1.85"
