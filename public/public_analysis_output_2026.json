@@ -1703,6 +1703,18 @@
           "h2h_under": "50.00%",
           "status": "🟠",
           "was_converted": false
+        },
+        {
+          "date": "2026-12-22",
+          "match": "Trabzonspor vs Kocaelispor",
+          "final_odds": "2.38",
+          "original_odds": "2.38",
+          "original_prediction": "Under2.5",
+          "final_prediction": "Under2.5",
+          "score": "",
+          "h2h_under": "50.00%",
+          "status": "🟠",
+          "was_converted": false
         }
       ],
       "single_stats": {
@@ -1714,8 +1726,8 @@
         "message": "No valid 2-match combos in 2026-12."
       },
       "filtered_stats": {
-        "total_matches_in_month": 12,
-        "matches_above_threshold": 7
+        "total_matches_in_month": 13,
+        "matches_above_threshold": 8
       }
     }
   ],
@@ -1730,7 +1742,7 @@
     "Single Match EV: -0.0187 (📉 NEGATIVE)",
     "Strategy: Select top 2 matches per day with highest H2H Under % and odds >= 2.0",
     "Note: * indicates Over2.5 predictions converted to Under2.5 odds",
-    "Total matches analyzed: 262",
+    "Total matches analyzed: 263",
     "Matches converted from Over2.5: 0"
   ],
   "conversion_info": {
