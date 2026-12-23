@@ -1702,8 +1702,7 @@
           "score": "0-1",
           "h2h_under": "50.00%",
           "status": "✅",
-          "was_converted": false,
-          "score_source": "bettingclosed"
+          "was_converted": false
         },
         {
           "date": "2026-12-22",
@@ -1728,34 +1727,46 @@
           "h2h_under": "66.67%",
           "status": "🟠",
           "was_converted": false
+        },
+        {
+          "date": "2026-12-24",
+          "match": "Ceramica Cleopat vs EL Ahly",
+          "final_odds": "2.32",
+          "original_odds": "1.92",
+          "original_prediction": "Over2.5",
+          "final_prediction": "Under2.5 (converted)",
+          "score": "",
+          "h2h_under": "53.85%",
+          "status": "🟠",
+          "was_converted": true
         }
       ],
       "single_stats": {
-        "under_2.5_percentage": "25.00%",
-        "under_2.5_count": "1/4",
-        "average_odds": "2.60"
+        "under_2.5_percentage": "40.00%",
+        "under_2.5_count": "2/5",
+        "average_odds": "2.56"
       },
       "combo_stats": {
         "message": "No valid 2-match combos in 2026-12."
       },
       "filtered_stats": {
-        "total_matches_in_month": 14,
-        "matches_above_threshold": 9
+        "total_matches_in_month": 15,
+        "matches_above_threshold": 10
       }
     }
   ],
   "yearly_stats": {
     "single_stats": {
-      "under_2.5_percentage": "36.54%",
-      "under_2.5_count": "38/104",
-      "average_odds": "2.69"
+      "under_2.5_percentage": "37.14%",
+      "under_2.5_count": "39/105",
+      "average_odds": "2.68"
     }
   },
   "notable_analysis": [
-    "Single Match EV: -0.0187 (📉 NEGATIVE)",
+    "Single Match EV: -0.0035 (📉 NEGATIVE)",
     "Strategy: Select top 2 matches per day with highest H2H Under % and odds >= 2.0",
     "Note: * indicates Over2.5 predictions converted to Under2.5 odds",
-    "Total matches analyzed: 264",
+    "Total matches analyzed: 265",
     "Matches converted from Over2.5: 0"
   ],
   "conversion_info": {
