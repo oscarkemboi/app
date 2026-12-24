@@ -1723,10 +1723,11 @@
           "original_odds": "2.01",
           "original_prediction": "Under2.5",
           "final_prediction": "Under2.5",
-          "score": "",
+          "score": "3-2",
           "h2h_under": "66.67%",
           "status": "🟠",
-          "was_converted": false
+          "was_converted": false,
+          "score_source": "bettingclosed"
         },
         {
           "date": "2026-12-24",
@@ -1737,6 +1738,18 @@
           "final_prediction": "Under2.5 (converted)",
           "score": "",
           "h2h_under": "53.85%",
+          "status": "🟠",
+          "was_converted": true
+        },
+        {
+          "date": "2026-12-25",
+          "match": "Ironi Rishon Lez vs Hapoel Petach..",
+          "final_odds": "2.70",
+          "original_odds": "1.72",
+          "original_prediction": "Over2.5",
+          "final_prediction": "Under2.5 (converted)",
+          "score": "",
+          "h2h_under": "50.00%",
           "status": "🟠",
           "was_converted": true
         }
@@ -1750,8 +1763,8 @@
         "message": "No valid 2-match combos in 2026-12."
       },
       "filtered_stats": {
-        "total_matches_in_month": 15,
-        "matches_above_threshold": 10
+        "total_matches_in_month": 16,
+        "matches_above_threshold": 11
       }
     }
   ],
@@ -1766,7 +1779,7 @@
     "Single Match EV: -0.0035 (📉 NEGATIVE)",
     "Strategy: Select top 2 matches per day with highest H2H Under % and odds >= 2.0",
     "Note: * indicates Over2.5 predictions converted to Under2.5 odds",
-    "Total matches analyzed: 265",
+    "Total matches analyzed: 266",
     "Matches converted from Over2.5: 0"
   ],
   "conversion_info": {
