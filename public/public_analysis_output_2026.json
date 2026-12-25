@@ -1726,8 +1726,7 @@
           "score": "3-2",
           "h2h_under": "66.67%",
           "status": "🟠",
-          "was_converted": false,
-          "score_source": "bettingclosed"
+          "was_converted": false
         },
         {
           "date": "2026-12-24",
@@ -1736,10 +1735,11 @@
           "original_odds": "1.92",
           "original_prediction": "Over2.5",
           "final_prediction": "Under2.5 (converted)",
-          "score": "",
+          "score": "2-2",
           "h2h_under": "53.85%",
           "status": "🟠",
-          "was_converted": true
+          "was_converted": true,
+          "score_source": "bettingclosed"
         },
         {
           "date": "2026-12-25",
@@ -1752,34 +1752,46 @@
           "h2h_under": "50.00%",
           "status": "🟠",
           "was_converted": true
+        },
+        {
+          "date": "2026-12-26",
+          "match": "Chesterfield vs Northampton Town",
+          "final_odds": "2.05",
+          "original_odds": "2.05",
+          "original_prediction": "Under2.5",
+          "final_prediction": "Under2.5",
+          "score": "",
+          "h2h_under": "100.00%",
+          "status": "🟠",
+          "was_converted": false
         }
       ],
       "single_stats": {
-        "under_2.5_percentage": "40.00%",
-        "under_2.5_count": "2/5",
-        "average_odds": "2.56"
+        "under_2.5_percentage": "33.33%",
+        "under_2.5_count": "2/6",
+        "average_odds": "2.47"
       },
       "combo_stats": {
         "message": "No valid 2-match combos in 2026-12."
       },
       "filtered_stats": {
-        "total_matches_in_month": 16,
-        "matches_above_threshold": 11
+        "total_matches_in_month": 17,
+        "matches_above_threshold": 12
       }
     }
   ],
   "yearly_stats": {
     "single_stats": {
-      "under_2.5_percentage": "37.14%",
-      "under_2.5_count": "39/105",
+      "under_2.5_percentage": "36.79%",
+      "under_2.5_count": "39/106",
       "average_odds": "2.68"
     }
   },
   "notable_analysis": [
-    "Single Match EV: -0.0035 (📉 NEGATIVE)",
+    "Single Match EV: -0.0153 (📉 NEGATIVE)",
     "Strategy: Select top 2 matches per day with highest H2H Under % and odds >= 2.0",
     "Note: * indicates Over2.5 predictions converted to Under2.5 odds",
-    "Total matches analyzed: 266",
+    "Total matches analyzed: 267",
     "Matches converted from Over2.5: 0"
   ],
   "conversion_info": {
